@@ -26,4 +26,13 @@ rescue LoadError
   puts "yard is not available. Run bundle install first."
 end
 
+desc "Run every check CI runs: Chefstyle, then the unit tests (changes no files)"
+task check: %i{style spec}
+
+desc "Run Chefstyle only"
+task lint: :style
+
+desc "Auto-correct Chefstyle offenses"
+task fmt: "style:autocorrect"
+
 task default: %i{style spec}
