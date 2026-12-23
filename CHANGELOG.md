@@ -4,6 +4,14 @@ All notable changes to this project are documented in this file. The format foll
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.2.1](https://github.com/noderings/knife-noderings/compare/v0.2.0...v0.2.1) (2026-12-23)
+
+
+### Documentation
+
+* link the official Go SDK in the README ([#8](https://github.com/noderings/knife-noderings/issues/8)) ([1397c04](https://github.com/noderings/knife-noderings/commit/1397c04e5e7dbb33e2e7ed1303f97efc8af5117c))
+* tidy README header and add links ([557f2f1](https://github.com/noderings/knife-noderings/commit/557f2f10e4da804c6bd066aa2621ac897b3496ba))
+
 ## [0.2.0](https://github.com/noderings/knife-noderings/compare/v0.1.0...v0.2.0) (2026-11-26)
 
 
